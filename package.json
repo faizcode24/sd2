@@ -1,0 +1,12 @@
+{
+  "name": "testmu-sdet2-faiz",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "allure-playwright": "^3.2.0"
+  }
+}
